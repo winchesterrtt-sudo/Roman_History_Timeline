@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman World History Timeline</title>
+<meta name="description" content="A month-by-month timeline of the Roman world, 753 BC to AD 650: rulers, consuls, wars, disasters, games, people, laws, buildings, eclipses and more.">
+<style>
+:root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.4}
+h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
+.intro{color:var(--muted);margin:0 0 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+form .wide{grid-column:1/-1}
+label{font-size:.8em;color:var(--muted);display:block}
+input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
+button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
+button.alt{background:#fff;color:var(--accent)}
+button:disabled{opacity:.5;cursor:wait}
+.btns{display:flex;gap:8px;align-items:end}
+.checks{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;grid-column:1/-1;font-size:.9em}
+.checks label{display:flex;gap:6px;align-items:center;color:var(--ink);font-size:1em}
+.checks input{width:auto}
+#state{color:var(--muted);margin:6px 0 10px;min-height:1.4em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:.85em;white-space:nowrap}
+tr.yh td{background:var(--head);font-weight:bold;color:var(--accent);border-bottom:2px solid var(--line)}
+tr.yh .sub{font-weight:normal}
+tr.hit{cursor:pointer}
+tr.hit:hover,tr.hit.open{background:#faf7f1}
+tr.empty td{color:#999;font-size:.85em}
+tr.cont td{color:var(--muted)}
+.unk{color:var(--muted);font-size:.85em}
+.sub{color:var(--muted);font-size:.82em}
+.when{white-space:nowrap}
+.tag{display:inline-block;padding:1px 7px;border-radius:9px;font-size:.78em;white-space:nowrap;background:#eee;color:#333}
+.place{font-size:.88em;max-width:220px}
+tr.det td{background:#fcfbf8}
+tr.det p{margin:4px 0}
+tr.det b{color:#444}
+.lnk a,footer a{color:var(--accent)}
+#more{margin:12px 0;width:auto;padding:8px 18px}
+footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+body.embed h1,body.embed .intro{display:none}
+@media (max-width:640px){.place,th.place{display:none}body{padding:10px}th,td{padding:6px 5px}.when{white-space:normal;font-size:.8em;width:70px}.tag{font-size:.72em}}
+</style>
+</head>
+<body>
+<h1>Roman World History Timeline</h1>
+<p class="intro">A month-by-month timeline from the founding of Rome (753 BC) to AD 650: rulers and consuls, wars and disasters, games, famous people, laws, buildings, religion, eclipses and comets, and more. Search for anything (e.g. <i>Hannibal</i>, <i>eruption</i>, <i>Britain</i>), choose a kind of event or a span of years, and click a row for details and sources.</p>
+<form id="form">
+  <div class="wide"><label for="q">Search (any words, e.g. "caesar", "vesuvius", "olympic")</label><input id="q" type="search" autocomplete="off"></div>
+  <div><label for="cls">Kind of event</label><select id="cls"><option value="">All kinds</option></select></div>
+  <div><label for="from">From (year)</label><input id="from" placeholder="e.g. 753 BC"></div>
+  <div><label for="to">To (year)</label><input id="to" placeholder="e.g. AD 650"></div>
+  <div><label for="conf">Confidence</label><select id="conf"><option value="">Any</option><option>High</option><option>Medium</option><option>Low</option></select></div>
+  <div class="checks">
+    <label><input type="checkbox" id="cont"> Show "continuing" lines for long events</label>
+    <label><input type="checkbox" id="months"> Show every month with its full and new moon (spans of up to 25 years)</label>
+  </div>
+  <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
+</form>
+<div id="state">Loading...</div>
+<div class="wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Kind</th><th class="place">Place</th></tr></thead><tbody id="rows"></tbody></table></div>
+<button id="more" class="alt" hidden>Show more</button>
+<footer>
+Compiled for Mark Vickery's Roman projects from many sources. Many dates are approximate, traditional or calculated; each row says how its date is known and how confident it is. Before 45 BC the Roman calendar often drifted from the seasons, so Roman months in early years are only a guide.<br>
+Sources: the ancient historians and the other works named in each row; disasters from the NOAA National Centers for Environmental Information and the Smithsonian Global Volcanism Program; eclipses from NASA's Five Millennium Catalogs (Espenak and Meeus); planets, moon phases and calculated dates with Astronomy Engine (Don Cross, MIT licence); emperors' dates from Wikidata (CC0); Olympic victors from Eusebius' <i>Chronicle</i> (translated by Robert Bedrosian); Roman military postings from Roman Inscriptions of Britain (CC BY 4.0) and the LIST dataset (Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute;, CC BY 4.0). The list of consuls and dictators is based on Wikipedia contributors, "List of Roman consuls" and "List of Roman dictators" (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>).<br>
+&copy; 2026 Mark Vickery. This timeline is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
