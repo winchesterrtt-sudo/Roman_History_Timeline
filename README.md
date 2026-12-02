@@ -10,6 +10,8 @@ eclipses, comets and planets, and more. It was compiled by Mark Vickery in Decem
   others), plus "continuing" lines for long events such as wars and climate periods.
 - **The army and first contacts:** army reforms, the first use of weapons and armour, and the first recorded
   meetings with other peoples (search "Army reform", "Arms and armour" or "First contact").
+- **The consuls of each year:** ancient writers dated a year by its consuls, so each year heading and each event's
+  details name that year's consuls (509 BC to AD 541).
 - **Every month** from 753 BC to AD 650 can be shown, with the dates of its full and new moons.
 - **Every event says how its date is known.** It may be stated in an ancient source, taken from a catalogue,
   calculated from the Moon or planets, traditional, or approximate. Each event also has a confidence level.
