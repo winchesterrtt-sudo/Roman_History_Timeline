@@ -32,7 +32,7 @@
   function lk(kind, i) { return D.lookups[kind][i] || ''; }
 
   function load() {
-    fetch('data/timeline.json').then(function (r) { return r.json(); }).then(function (d) {
+    fetch('data/timeline.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
       D = d;
       d.fields.forEach(function (f, i) { F[f] = i; });
       var counts = {};
