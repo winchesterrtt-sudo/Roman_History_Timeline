@@ -175,7 +175,7 @@
       encodeURIComponent(lat) + '&mlon=' + encodeURIComponent(lon) + '#map=8/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lon) + '">map</a>)</span>' : ''));
     add('Roman status', esc(lk('status', get(e, 'status'))));
     add('Ruling at Rome', esc(lk('ruler', get(e, 'ruler'))));
-    add('Effect on Rome (1-10)', esc(get(e, 'effect')));
+    add(lk('cls', get(e, 'cls')) === 'Serendipitous' ? 'Benefit to Rome (1-10)' : 'Effect on Roman Empire', esc(get(e, 'effect')));
     add('Deaths', esc(get(e, 'fatal')));
     add('Size', esc(get(e, 'mag')));
     add('Ancient sources', esc(get(e, 'asrc')));
