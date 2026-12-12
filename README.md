@@ -14,6 +14,8 @@ eclipses, comets and planets, and more. It was compiled by Mark Vickery in Decem
   meetings with other peoples (search "Reform", "Arms and armour" or "First contact").
 - **The consuls of each year:** ancient writers dated a year by its consuls, so each year heading and each event's
   details name that year's consuls (509 BC to AD 541).
+- **The tribunician power of each emperor:** inscriptions and coins are dated by the number of times an emperor had held it (TRIB POT XIII), so each year heading and each event's
+  details give the number each emperor had reached that year (23 BC to AD 305). Up to Domitian the number changed part-way through the year, so two are shown (Vespasian V–VI).
 - **Every month** from 753 BC to AD 650 can be shown, with the dates of its full and new moons.
 - **Every event says how its date is known.** It may be stated in an ancient source, taken from a catalogue,
   calculated from the Moon or planets, traditional, or approximate. Each event also has a confidence level.

@@ -126,8 +126,10 @@
       if (y !== last) {
         var ru = D.rulers[String(y)];
         var co = (D.consuls || {})[String(y)];
+        var tp = (D.tribpot || {})[String(y)];
         html.push('<tr class="yh"><td colspan="4">' + ylabel(y) + ' <span class="sub">' + esc(ru != null ? lk('ruler', ru) : '') +
-          (co ? (ru != null ? ' &middot; ' : '') + 'Consuls: ' + esc(co) : '') + '</span></td></tr>');
+          (co ? (ru != null ? ' &middot; ' : '') + 'Consuls: ' + esc(co) : '') +
+          (tp ? ((ru != null || co) ? ' &middot; ' : '') + 'Tribunician power: ' + esc(tp) : '') + '</span></td></tr>');
         last = y;
       }
       html.push(r.empty ? emptyRow(r) : eventRow(r, i));
@@ -164,6 +166,7 @@
     add('Notes', esc(get(e, 'notes')));
     add('When', esc(get(e, 'ylabel') || ylabel(y)) + (m ? ', ' + romanMonth(m, y) + ' (' + MONTHS[m - 1] + ')' : ''));
     add('Consuls for the year', esc((D.consuls || {})[String(y)]));
+    add('Tribunician power in this year', esc((D.tribpot || {})[String(y)]));
     var cert = lk('cert', get(e, 'cert')), basis = get(e, 'basis');
     add('How the date is known', esc([cert, basis !== cert ? basis : ''].filter(Boolean).join('; ')));
     var moon = m ? D.moons[y + '_' + m] : null;
