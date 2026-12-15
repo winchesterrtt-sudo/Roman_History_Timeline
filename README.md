@@ -8,7 +8,7 @@ eclipses, comets and planets, and more. It was compiled by Mark Vickery in Decem
 
 ## What is in it
 
-- **About 10,000 events** in 27 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
+- **12,746 events** in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
   others), plus "continuing" lines for long events such as wars and climate periods.
 - **The army and first contacts:** army reforms, the first use of weapons and armour, and the first recorded
   meetings with other peoples (search "Reform", "Arms and armour" or "First contact").
