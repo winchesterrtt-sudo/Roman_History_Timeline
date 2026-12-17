@@ -10,11 +10,11 @@ Winchester Rogue Traders: https://www.winchesterrtt.com/
 
 A searchable, month-by-month timeline of the Roman world from the founding of Rome (753 BC) to AD 650. It covers
 rulers and consuls, wars and disasters, games, famous people, laws and the constitution, buildings, religion,
-eclipses, comets and planets, and more. It was compiled by Mark Vickery in December 2026.
+eclipses, comets and planets, and more. It was compiled Vickery in December 2026.
 
 What is in it
 
-- 12,746 events in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
+- 14,400 events in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
   others), plus "continuing" lines for long events such as wars and climate periods.
 - The army and first contacts: army reforms, the first use of weapons and armour, and the first recorded
   meetings with other peoples (search "Reform", "Arms and armour" or "First contact").
@@ -59,6 +59,8 @@ Sources and credits
   and Sobotková, CC BY 4.0).
 - Consuls and dictators: based on Wikipedia contributors, "List of Roman consuls" and "List of Roman dictators"
   (CC BY-SA 4.0).
+
+Ancient texts: Ammianus Marcellinus, Appian, Arrian, Athenaeus, Ausonius, Cassius Dio, Cicero, Dio Chrysostom, Diogenes Laertius, Herodian, the Historia Augusta, Josephus, Julian, Juvenal, Livy, Lucian, Martial, Ovid, Philostratus, Plutarch, Procopius, Seneca the Younger, Silius Italicus, Statius, Suetonius, Tacitus, Valerius Maximus and Xenophon were read in the digital editions of the Perseus Digital Library (https://www.perseus.tufts.edu/, CC BY-SA 4.0). Athenaeus is the translation by C. D. Yonge (1854). Letters of Cassiodorus: the translation by Thomas Hodgkin (1886), from Project Gutenberg. Coins: Online Coins of the Roman Empire (OCRE) and Coinage of the Roman Republic Online (CRRO), American Numismatic Society (https://numismatics.org/ocre/, ODbL 1.0). Aelius Aristides, Artemidorus, Galen, Libanius, Philo and Polyaenus were read in the First1KGreek editions of the Open Greek and Latin Project (CC BY-SA 4.0). Aurelius Victor, Catullus, Claudian, Claudius Mamertinus, Curtius Rufus, the Epitome de Caesaribus, Festus, Horace, Lucan, Macrobius, Persius, Propertius, Quintilian, Rutilius Namatianus, Seneca the Elder and Tibullus were read in the Latin texts of the Tesserae Project (UB Public License 1.0). Other authors come from The Latin Library and from older translations, out of copyright. Facts were taken from these texts and put in new words.
 
 © 2026 Mark Vickery. This timeline is licensed under CC BY-SA 4.0
 (https://creativecommons.org/licenses/by-sa/4.0/).
