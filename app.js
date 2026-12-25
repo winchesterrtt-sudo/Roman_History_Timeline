@@ -31,9 +31,26 @@
   function get(e, f) { return e[F[f]]; }
   function lk(kind, i) { return D.lookups[kind][i] || ''; }
 
+  // yearly festivals of a month, from data/festivals.json: [name, date, summary, first year, last year]
+  function festivals(y, m) {
+    return ((D.fest || {})[m] || []).filter(function (f) { return y >= f[3] && y <= f[4]; });
+  }
+  function festRow(y, m) {
+    var f = m ? festivals(y, m) : [];
+    if (!f.length) return '';
+    var n = f.slice(0, 4).map(function (x) { return esc(x[0]); }).join(', ');
+    return '<tr class="fest"><td class="when"></td><td colspan="3"><details><summary><b>Festivals this month (' + f.length + '):</b> ' + n + (f.length > 4 ? ' and ' + (f.length - 4) + ' more' : '') +
+      '</summary>' + festList(f) + '</details></td></tr>';
+  }
+  function festList(f) {
+    return '<ul>' + f.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>, ' + esc(x[1]) + '. ' + esc(x[2]) + '</li>'; }).join('') + '</ul>';
+  }
+
   function load() {
-    fetch('data/timeline.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
-      D = d;
+    Promise.all([fetch('data/timeline.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      fetch('data/festivals.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (both) {
+      var d = both[0];
+      D = d; D.fest = both[1];
       d.fields.forEach(function (f, i) { F[f] = i; });
       var counts = {};
       d.events.forEach(function (e) { if (!get(e, 'cont')) counts[get(e, 'cls')] = (counts[get(e, 'cls')] || 0) + 1; });
@@ -61,6 +78,7 @@
     if (p.get('q')) $('q').value = p.get('q');
     if (p.get('from')) $('from').value = p.get('from');
     if (p.get('to')) $('to').value = p.get('to');
+    if (p.get('festivals') === '1') $('fest').checked = true;
     if (p.get('kind')) {
       var i = D.lookups.cls.indexOf(p.get('kind'));
       if (i >= 0) $('cls').value = i;
@@ -99,7 +117,8 @@
     if ($('from').value) u.set('from', $('from').value);
     if ($('to').value) u.set('to', $('to').value);
     if (cls !== '') u.set('kind', D.lookups.cls[+cls]);
-    history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
+    if ($('fest').checked) u.set('festivals', '1');
+    try { history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '')); } catch (err) { }
     more();
   }
 
@@ -133,12 +152,15 @@
         last = y;
       }
       html.push(r.empty ? emptyRow(r) : eventRow(r, i));
+      var nx = rows[i + 1];
+      if ($('fest').checked && (!nx || yearOf(nx) !== y || monthOf(nx) !== monthOf(r))) html.push(festRow(y, monthOf(r)));
     }
     tb.insertAdjacentHTML('beforeend', html.join(''));
     shown = end;
     $('more').hidden = shown >= rows.length;
   }
   function yearOf(r) { return r.empty ? r.year : get(r, 'year'); }
+  function monthOf(r) { return r.empty ? r.month : get(r, 'month'); }
 
   function when(y, m) {
     if (!m) return '<span class="unk">Month unknown</span>';
@@ -171,6 +193,8 @@
     add('How the date is known', esc([cert, basis !== cert ? basis : ''].filter(Boolean).join('; ')));
     var moon = m ? D.moons[y + '_' + m] : null;
     if (moon) add('Moon that month', (moon[0] ? 'full moon ' + esc(moon[0]) : '') + (moon[1] ? (moon[0] ? '; ' : '') + 'new moon ' + esc(moon[1]) : '') + ' ' + MONTHS[m - 1]);
+    var fe = m ? festivals(y, m) : [];
+    if (fe.length) add('Festivals this month', esc(fe.map(function (x) { return x[0]; }).join(', ')));
     add('Type', esc([lk('cat', get(e, 'cat')), lk('typ', get(e, 'type'))].filter(Boolean).join(' - ')));
     var lat = get(e, 'lat'), lon = get(e, 'lon');
     var place = [get(e, 'loc'), get(e, 'modern'), lk('cls', get(e, 'cls')) === 'Ruler' ? '' : lk('prov', get(e, 'prov'))].filter(Boolean).join(' - ');
@@ -197,10 +221,10 @@
   });
   $('form').addEventListener('submit', search);
   $('more').addEventListener('click', more);
-  ['cls', 'conf', 'cont', 'months'].forEach(function (id) { $(id).addEventListener('change', function () { if (D) search(); }); });
+  ['cls', 'conf', 'cont', 'months', 'fest'].forEach(function (id) { $(id).addEventListener('change', function () { if (D) search(); }); });
   $('clear').addEventListener('click', function () {
     $('q').value = ''; $('from').value = ''; $('to').value = ''; $('cls').value = ''; $('conf').value = '';
-    $('cont').checked = false; $('months').checked = false; search();
+    $('cont').checked = false; $('months').checked = false; $('fest').checked = false; search();
   });
   load();
 })();
