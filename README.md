@@ -8,8 +8,8 @@ eclipses, comets and planets, and more. It was compiled in December 2026.
 
 ## What is in it
 
-- **11,034 events** in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
-  others), plus 3,814 "continuing" lines for long events such as wars and climate periods.
+- **11,384 events** in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
+  others), plus 3,967 "continuing" lines for long events such as wars and climate periods.
 - **The army and first contacts:** army reforms, the first use of weapons and armour, and the first recorded
   meetings with other peoples (search "Reform", "Arms and armour" or "First contact").
 - **The consuls of each year:** ancient writers dated a year by its consuls, so each year heading and each event's
@@ -17,7 +17,7 @@ eclipses, comets and planets, and more. It was compiled in December 2026.
 - **The tribunician power of each emperor:** inscriptions and coins are dated by the number of times an emperor had held it (TRIB POT XIII), so each year heading and each event's
   details give the number each emperor had reached that year (23 BC to AD 305). Up to Domitian the number changed part-way through the year, so two are shown (Vespasian V–VI).
 - **Every month** from 753 BC to AD 650 can be shown, with the dates of its full and new moons.
-- **The festivals of each month:** 176 yearly Roman and Greek festivals and temple anniversaries can be shown under the
+- **The festivals of each month:** 272 yearly Roman and Greek festivals and temple anniversaries can be shown under the
   month in which they fell.
 - **Every event says how its date is known.** It may be stated in an ancient source, taken from a catalogue,
   calculated from the Moon or planets, traditional, or approximate. Each event also has a confidence level.
@@ -50,7 +50,7 @@ eclipses, comets and planets, and more. It was compiled in December 2026.
 ## Sources and credits
 
 - **Ancient sources:** the ancient historians and the other works named in each event.
-- **Disasters:** NOAA National Centers for Environmental Information, and the Smithsonian Global Volcanism Program.
+- **Disasters:** NOAA National Centers for Environmental Information, the Smithsonian Global Volcanism Program, CFTI5Med, Catalogue of Strong Earthquakes in Italy and the Mediterranean (E. Guidoboni and others, INGV, CC BY 4.0), and EMTC 2.0, Euro-Mediterranean Tsunami Catalogue (A. Maramai and others, INGV, CC BY 4.0).
 - **Eclipses:** NASA's Five Millennium Catalogs of Solar and Lunar Eclipses (Espenak and Meeus).
 - **Planets, moon phases and calculated dates:** Astronomy Engine (Don Cross, MIT licence).
 - **Emperors' dates:** Wikidata (CC0).
