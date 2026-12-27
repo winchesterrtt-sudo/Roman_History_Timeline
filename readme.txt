@@ -14,8 +14,8 @@ eclipses, comets and planets, and more. It was compiled in December 2026.
 
 What is in it
 
-- 11,384 events in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
-  others), plus 3,967 "continuing" lines for long events such as wars and climate periods.
+- 11,701 events in 28 kinds (Conflict, Disaster, Serendipitous, Games, Ruler, Consuls, Person, Constitution, Sky, Governor and
+  others), plus 4,017 "continuing" lines for long events such as wars and climate periods.
 - The army and first contacts: army reforms, the first use of weapons and armour, and the first recorded
   meetings with other peoples (search "Reform", "Arms and armour" or "First contact").
 - The consuls of each year: ancient writers dated a year by its consuls, so each year heading and each event's

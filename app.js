@@ -1,4 +1,4 @@
-// Roman World History Timeline - search page (02/12/2026). Loads data/timeline.json (made by scripts\build_web.py).
+// Roman World History Timeline - search page (02/12/2026). Loads data/timeline.json.
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
